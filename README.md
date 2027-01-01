@@ -1,9 +1,9 @@
 <p align="center"><img src="banner.svg" alt="Isanka Chathura Kumarathunga. Born in Networking. Building in DevOps." width="100%"></p>
 
 <p align="center">
-[![Portfolio](https://img.shields.io/badge/Portfolio-ffb547?style=for-the-badge)](https://portfolio.isanka-kumarathunga.workers.dev)
-[![CloudOps with Isanka](https://img.shields.io/badge/CloudOps%20with%20Isanka-2ea88a?style=for-the-badge)](https://sites.google.com/view/cloudopswithisanka/home)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/isanka-chathura-056300159/)
+<a href="https://portfolio.isanka-kumarathunga.workers.dev"><img src="https://img.shields.io/badge/Portfolio-ffb547?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://sites.google.com/view/cloudopswithisanka/home"><img src="https://img.shields.io/badge/CloudOps%20with%20Isanka-2ea88a?style=for-the-badge" alt="CloudOps with Isanka"></a>
+<a href="https://www.linkedin.com/in/isanka-chathura-056300159/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
 ## 👋 About me
