@@ -45,14 +45,3 @@
 
 My knowledge hub of cloud and DevOps guides. Each one starts from the basics and goes step by step into the deeper parts.
 👉 **[Visit CloudOps with Isanka](https://sites.google.com/view/cloudopswithisanka/home)**
-
-## 🎓 Certifications
-
-| Certification | Years |
-|---|---|
-| AWS Solutions Architect – Associate | 2024 – 2027 |
-| AWS SysOps Administrator – Associate | 2024 – 2027 |
-| HashiCorp Terraform Associate (003) | 2026 – 2028 |
-| ITIL Foundation | 2023 |
-
-Also previously certified: RHCE, Cisco Enterprise Core, CCNA, Oracle Cloud Infrastructure, Fortinet NSE 2.
