@@ -56,6 +56,3 @@ My knowledge hub of cloud and DevOps guides. Each one starts from the basics and
 | ITIL Foundation | 2023 |
 
 Also previously certified: RHCE, Cisco Enterprise Core, CCNA, Oracle Cloud Infrastructure, Fortinet NSE 2.
-
----
-<p align="center"><i>Open to conversations about cloud, DevOps and platform security.</i></p>
