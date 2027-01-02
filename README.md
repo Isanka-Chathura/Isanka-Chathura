@@ -2,7 +2,7 @@
 
 <p align="center">
 <a href="https://portfolio.isanka-kumarathunga.workers.dev"><img src="https://img.shields.io/badge/Portfolio-ffb547?style=for-the-badge" alt="Portfolio"></a>
-<a href="https://sites.google.com/view/cloudopswithisanka/home"><img src="https://img.shields.io/badge/CloudOps%20with%20Isanka-2ea88a?style=for-the-badge" alt="CloudOps with Isanka"></a>
+<a href="https://sites.google.com/view/devopswithisanka/home"><img src="https://img.shields.io/badge/DevOps%20with%20Isanka-2ea88a?style=for-the-badge" alt="DevOps with Isanka"></a>
 <a href="https://www.linkedin.com/in/isanka-chathura-056300159/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
@@ -41,7 +41,7 @@
 **Platform & network**<br>
 ![WSO2 API Manager](https://img.shields.io/badge/WSO2%20API%20Manager-1f3b36?style=for-the-badge) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white) ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white) ![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white) ![Check Point](https://img.shields.io/badge/Check%20Point-1f3b36?style=for-the-badge)
 
-## 📚 CloudOps with Isanka
+## 📚 DevOps with Isanka
 
 My knowledge hub of cloud and DevOps guides. Each one starts from the basics and goes step by step into the deeper parts.
-👉 **[Visit CloudOps with Isanka](https://sites.google.com/view/cloudopswithisanka/home)**
+👉 **[Visit DevOps with Isanka](https://sites.google.com/view/devopswithisanka/home)**
